@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Therapist",
+  "description": "An AI Career Roast and Intervention platform that analyzes your GitHub profile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
